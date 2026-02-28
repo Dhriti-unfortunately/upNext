@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week Tasks - Placement Prep Starter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html">Home</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container">
+    <header>
+      <h2 id="week-title">Week 1</h2>
+      <div id="week-note" class="locked-note"></div>
+    </header>
+
+    <div id="week-tasks" class="task-list">
+      <!-- tasks for the current week will be rendered here by script.js -->
+    </div>
+
+    <div style="margin-top:16px;display:flex;gap:8px;justify-content:space-between;">
+      <button id="prev-week" class="btn btn-outline">◀ Previous</button>
+      <button id="take-quiz" class="btn btn-primary">Take Mock Interview</button>
+      <button id="next-week" class="btn btn-outline">Next ▶</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

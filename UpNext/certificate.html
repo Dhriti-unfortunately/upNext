@@ -1,0 +1,34 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Certificate - UpNext</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .certificate{padding:24px;border:6px solid #333;text-align:center;background:#fff;color:#000}
+    .locked-notice{padding:16px;background:#fee;border-radius:6px}
+  </style>
+</head>
+<body>
+  <header class="top-nav">
+    <a href="index.html" class="brand">UpNext</a>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="week.html">Week</a>
+      <a href="leaderboard.html">Leaderboard</a>
+      <a href="chatroom.html">Chat</a>
+      <a href="perks.html">Perks</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h2>Placement Readiness Certificate</h2>
+    <div id="certificate-root">
+      <!-- certificate rendered by script.js -->
+    </div>
+    <p><button id="download-certificate" onclick="downloadCertificatePDF()">Download PDF</button></p>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

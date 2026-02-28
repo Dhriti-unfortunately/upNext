@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Placement Prep Starter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html">Home</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container">
+    <header class="dashboard-header">
+      <h2 id="greeting">Welcome</h2>
+      <p id="branch-badge" class="branch-badge"></p>
+    </header>
+    <div class="progress-bar-container">
+      <div class="progress-bar">
+        <div id="overall-progress-fill" class="progress-fill" style="width:0%"></div>
+      </div>
+      <div id="overall-progress-text" class="progress-text">0% completed</div>
+    </div>
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">⭐</div>
+        <div class="stat-content">
+          <div class="stat-value" id="points">0</div>
+          <div class="stat-sub" id="level">Level 1</div>
+          <div class="stat-label">Points</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🔥</div>
+        <div class="stat-content">
+          <div class="stat-value" id="streak">0</div>
+          <div class="stat-label">Streak</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📊</div>
+        <div class="stat-content">
+          <div class="stat-value" id="progress">0%</div>
+          <div class="stat-label">Progress</div>
+        </div>
+      </div>
+    </section>
+    <section class="roadmap-section" id="roadmap-section">
+      <h3>8-Week Roadmap</h3>
+      <div id="roadmap-cards" class="roadmap-cards">
+        <!-- weekly cards will be inserted here -->
+      </div>
+    </section>
+
+    <section class="tasks-section">
+      <h3>Week 1 Tasks</h3>
+      <div id="task-list" class="task-list">
+        <!-- tasks placeholder -->
+      </div>
+    </section>
+    <div class="dashboard-footer">
+      <a href="resume.html" class="btn btn-outline">Build Resume</a>
+      <a href="leaderboard.html" class="btn btn-outline">Leaderboard</a>
+      <a href="settings.html" class="btn btn-secondary">Settings</a>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume - Placement Prep Starter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html">Home</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container resume-container">
+    <div class="resume-controls">
+      <div>
+        <label for="resume-name">Your full name</label>
+        <input id="resume-name" type="text" placeholder="e.g., Ananya Sharma" />
+      </div>
+      <div id="template-selector" style="margin-top:8px;">
+        <label>Template:</label>
+        <button id="tpl-minimal" class="btn btn-small">Modern Minimal</button>
+        <button id="tpl-classic" class="btn btn-small">Corporate Classic</button>
+      </div>
+      <div class="button-group">
+        <button id="generate-resume" class="btn btn-primary">Generate Resume</button>
+        <button id="download-pdf" class="btn btn-outline">Download as PDF</button>
+        <button id="download-docx" class="btn btn-outline">Download as Word (.doc)</button>
+        <a href="dashboard.html" class="btn btn-secondary">Back</a>
+      </div>
+    </div>
+
+    <div id="resume-preview" class="resume-preview">
+      <!-- generated resume will appear here -->
+    </div>
+  </div>
+
+  <!-- html2pdf for PDF export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
