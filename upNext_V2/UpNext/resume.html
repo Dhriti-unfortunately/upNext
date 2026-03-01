@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume - upNext</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html" class="brand">upNext</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container resume-container">
+    <div class="resume-controls">
+      <div>
+        <label for="resume-name">Your full name</label>
+        <input id="resume-name" type="text" placeholder="e.g., Ananya Sharma" />
+      </div>
+      <div id="template-selector" style="margin-top:8px;">
+        <label for="template-dropdown">Template:</label>
+        <select id="template-dropdown" class="btn" style="padding: 8px 12px; cursor: pointer;">
+          <option value="default">Default</option>
+          <option value="minimal">Modern Minimal</option>
+          <option value="classic">Corporate Classic</option>
+        </select>
+      </div>
+      <div class="button-group">
+        <button id="generate-resume" class="btn btn-primary">Generate Resume</button>
+        <button id="download-pdf" class="btn btn-outline">Download as PDF</button>
+        <button id="download-docx" class="btn btn-outline">Download as Word (.doc)</button>
+        <a href="dashboard.html" class="btn btn-secondary">Back</a>
+      </div>
+    </div>
+
+    <div id="resume-preview" class="resume-preview">
+      <!-- generated resume will appear here -->
+    </div>
+  </div>
+
+  <!-- RockyTalky Chatbot Widget -->
+  <div id="rockytalk-widget" class="rockytalk-widget">
+    <div class="rockytalk-header">
+      <span class="rockytalk-title">🚀 RockyTalky</span>
+      <button id="rockytalk-toggle" class="rockytalk-toggle-btn">−</button>
+    </div>
+    <div class="rockytalk-chat" id="rockytalk-chat">
+      <div class="rockytalk-messages" id="rockytalk-messages">
+        <div class="rockytalk-message bot-message">
+          <strong>RockyTalky:</strong> <p>Hi there! 🚀 I'm RockyTalky, your placement prep buddy! Ask me any questions about leveling up, perks, or tips for success!</p>
+        </div>
+      </div>
+      <div class="rockytalk-input-area">
+        <div class="rockytalk-quick-options" id="rockytalk-quick-options"></div>
+        <input type="text" id="rockytalk-input" class="rockytalk-input" placeholder="Type your question..." />
+        <button id="rockytalk-send" class="rockytalk-send-btn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- html2pdf for PDF export -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

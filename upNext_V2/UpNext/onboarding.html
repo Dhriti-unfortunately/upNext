@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Onboarding - upNext</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html" class="brand">upNext</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container">
+    <h2>Select Your Engineering Branch</h2>
+    <p id="welcome-name" style="font-weight:600;margin-bottom:12px;"></p>
+    <form id="onboarding-form" class="branch-form">
+      <!-- branch options -->
+      <label class="branch-option">
+        <input type="radio" name="branch" value="CSE" />
+        <span class="radio-custom"></span>
+        <div class="branch-content">
+          <strong>💻 CSE</strong>
+          <p>Computer Science &amp; Engineering</p>
+        </div>
+      </label>
+      <label class="branch-option">
+        <input type="radio" name="branch" value="EEE" />
+        <span class="radio-custom"></span>
+        <div class="branch-content">
+          <strong>⚡ EEE</strong>
+          <p>Electrical &amp; Electronics Engineering</p>
+        </div>
+      </label>
+      <label class="branch-option">
+        <input type="radio" name="branch" value="AIML" />
+        <span class="radio-custom"></span>
+        <div class="branch-content">
+          <strong>🤖 AIML</strong>
+          <p>AI &amp; Machine Learning</p>
+        </div>
+      </label>
+      <label class="branch-option">
+        <input type="radio" name="branch" value="Civil" />
+        <span class="radio-custom"></span>
+        <div class="branch-content">
+          <strong>🏗️ Civil</strong>
+          <p>Civil Engineering</p>
+        </div>
+      </label>
+      <label class="branch-option">
+        <input type="radio" name="branch" value="ECE" />
+        <span class="radio-custom"></span>
+        <div class="branch-content">
+          <strong>📡 ECE</strong>
+          <p>Electronics &amp; Communication</p>
+        </div>
+      </label>
+      <label class="branch-option">
+        <input type="radio" name="branch" value="Cybersecurity" />
+        <span class="radio-custom"></span>
+        <div class="branch-content">
+          <strong>🔐 Cybersecurity</strong>
+          <p>Network &amp; Info Security</p>
+        </div>
+      </label>
+      
+      <h3>Select Your Goals</h3>
+      <div class="goals-group">
+        <label><input type="checkbox" name="goal" value="Internship" /> Internship</label>
+        <label><input type="checkbox" name="goal" value="Higher Studies" /> Higher Studies</label>
+        <label><input type="checkbox" name="goal" value="Government Exams" /> Government Exams</label>
+        <label><input type="checkbox" name="goal" value="International Job" /> International Job</label>
+        <label><input type="checkbox" name="goal" value="Hackathons" /> Hackathons</label>
+      </div>
+    </form>
+    <div class="button-group">
+      <a href="index.html" class="btn btn-secondary">Back</a>
+      <button class="btn btn-primary" id="branch-continue">Continue</button>
+    </div>
+  </div>
+
+  <!-- RockyTalky Chatbot Widget -->
+  <div id="rockytalk-widget" class="rockytalk-widget">
+    <div class="rockytalk-header">
+      <span class="rockytalk-title">🚀 RockyTalky</span>
+      <button id="rockytalk-toggle" class="rockytalk-toggle-btn">−</button>
+    </div>
+    <div class="rockytalk-chat" id="rockytalk-chat">
+      <div class="rockytalk-messages" id="rockytalk-messages">
+        <div class="rockytalk-message bot-message">
+          <strong>RockyTalky:</strong> <p>Hi there! 🚀 I'm RockyTalky, your placement prep buddy! Ask me any questions about leveling up, perks, or tips for success!</p>
+        </div>
+      </div>
+      <div class="rockytalk-input-area">
+        <div class="rockytalk-quick-options" id="rockytalk-quick-options"></div>
+        <input type="text" id="rockytalk-input" class="rockytalk-input" placeholder="Type your question..." />
+        <button id="rockytalk-send" class="rockytalk-send-btn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

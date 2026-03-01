@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chatroom - upNext</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html" class="brand">upNext</a>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container">
+    <h2>Chatroom</h2>
+    <div id="chat-history" class="chat-history">
+      <!-- chat history populated by script.js -->
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chat-input" placeholder="Type your message..." />
+      <button id="send-btn" class="btn-primary">Send</button>
+    </div>
+  </div>
+
+  <!-- RockyTalky Chatbot Widget -->
+  <div id="rockytalk-widget" class="rockytalk-widget">
+    <div class="rockytalk-header">
+      <span class="rockytalk-title">🚀 RockyTalky</span>
+      <button id="rockytalk-toggle" class="rockytalk-toggle-btn">−</button>
+    </div>
+    <div class="rockytalk-chat" id="rockytalk-chat">
+      <div class="rockytalk-messages" id="rockytalk-messages">
+        <div class="rockytalk-message bot-message">
+          <strong>RockyTalky:</strong> <p>Hi there! 🚀 I'm RockyTalky, your placement prep buddy! Ask me any questions about leveling up, perks, or tips for success!</p>
+        </div>
+      </div>
+      <div class="rockytalk-input-area">
+        <div class="rockytalk-quick-options" id="rockytalk-quick-options"></div>
+        <input type="text" id="rockytalk-input" class="rockytalk-input" placeholder="Type your question..." />
+        <button id="rockytalk-send" class="rockytalk-send-btn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

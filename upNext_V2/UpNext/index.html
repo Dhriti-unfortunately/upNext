@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>upNext - Landing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html" class="brand">upNext</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container">
+    <header class="hero">
+      <h1>🚀 upNext</h1>
+      <p>Get placement-ready in 8 structured weeks with upNext</p>
+      <p class="hero-desc">
+        Follow a calm gamified roadmap that builds your coding skills, industry knowledge, and professional presence.
+      </p>
+      <div class="login-group" style="margin:20px 0;">
+        <label for="username" style="display:block;margin-bottom:6px;font-weight:600;">Your Name</label>
+        <input type="text" id="username" placeholder="Enter your name" style="padding:8px;width:100%;max-width:300px;border:1px solid #E8E8E8;border-radius:6px;" />
+        <small id="username-hint" style="display:block;color:#666;margin-top:4px;font-size:0.9em;"></small>
+      </div>
+      <div id="quote-container" style="margin:16px 0;padding:16px;background:rgba(107,142,255,0.08);border-radius:8px;max-width:400px;margin-left:auto;margin-right:auto;">
+        <p id="motivational-quote" style="margin:0;font-style:italic;color:#333;text-align:center;font-size:0.95em;"></p>
+      </div>
+      <p id="placement-ready" style="text-align:center;color:#444;font-weight:600;margin-top:8px;font-size:0.95em;"></p>
+      <button id="start-btn" class="btn-primary" style="padding:12px 28px;font-size:1.2rem;display:flex;align-items:center;gap:8px;margin:0 auto;">
+        <span>📊</span> Go to Dashboard
+      </button>
+    </header>
+    <section class="features">
+      <div class="feature">
+        <span>📚</span>
+        <h3>Structured Roadmap</h3>
+        <p>Guided tasks weekly for first-year topics.</p>
+      </div>
+      <div class="feature">
+        <span>🎮</span>
+        <h3>Gamified Progress</h3>
+        <p>Points, streaks and levels to keep you consistent.</p>
+      </div>
+      <div class="feature">
+        <span>📝</span>
+        <h3>Resume Builder</h3>
+        <p>Simple tool to draft your placement resume.</p>
+      </div>
+    </section>
+  </div>
+  <!-- RockyTalky Chatbot Widget -->
+  <div id="rockytalk-widget" class="rockytalk-widget">
+    <div class="rockytalk-header">
+      <span class="rockytalk-title">🚀 RockyTalky</span>
+      <button id="rockytalk-toggle" class="rockytalk-toggle-btn">−</button>
+    </div>
+    <div class="rockytalk-chat" id="rockytalk-chat">
+      <div class="rockytalk-messages" id="rockytalk-messages">
+        <div class="rockytalk-message bot-message">
+          <strong>RockyTalky:</strong> <p>Hi there! 🚀 I'm RockyTalky, your placement prep buddy! Ask me any questions about leveling up, perks, or tips for success!</p>
+        </div>
+      </div>
+      <div class="rockytalk-input-area">
+        <div class="rockytalk-quick-options" id="rockytalk-quick-options"></div>
+        <input type="text" id="rockytalk-input" class="rockytalk-input" placeholder="Type your question..." />
+        <button id="rockytalk-send" class="rockytalk-send-btn">Send</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
