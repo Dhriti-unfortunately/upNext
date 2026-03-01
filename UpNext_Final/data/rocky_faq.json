@@ -1,0 +1,16 @@
+{
+  "points": "Points are the in-app currency you earn for completing tasks, participating in mock interviews, and keeping streaks. Accumulate them to trade for perks or unlock higher levels.",
+  "how do i get points": "Earn points by finishing weekly coding tasks, passing mock interviews (with higher scores yielding bonus points), and logging in daily. Occasionally, special activities or challenges grant extra points.",
+  "what are points used for": "Points buy in-app perks such as resume export, extra hints, certificate generation, and other helpful features. They also contribute toward your leaderboard ranking.",
+  "level up": "Leveling up reflects your overall progress. Each level requires a certain number of completed tasks and interviews; reaching a new level may unlock new perks or features.",
+  "how should i level up": "Focus on completing all tasks for the current week, taking mock interviews regularly, and maintaining a streak. Reviewing feedback and improving weak areas accelerates your level progression.",
+  "export option": "To export your resume go to the Resume builder page and use the PDF or Word export button. Note that some export formats might require unlocking the corresponding perk first; check the Perks page for details.",
+  "formatting tips": "Keep your resume clean with clear headings, bullet‑pointed achievements, and consistent fonts. Use one page for most cases, highlight key projects and skills at the top, and quantify results where possible.",
+  "how to pass mock interview": "Practice common interview questions tailored to your branch, answer concisely, and review the feedback you receive. Aim to meet or exceed the passing threshold shown on the mock interview page; re‑take if necessary until you succeed.",
+  "how to buy a perk": "Open the Perks page, select the perk you want, and spend your points to unlock it. Some perks may have prerequisites or cost more as you progress.",
+  "what is a perk": "A perk is a purchasable bonus using points. Examples include export capabilities, hints for tasks, and priority feedback. Perks are meant to help you advance more smoothly.",
+  "how to view leaderboard": "Go to the Leaderboard page to see ranks, points, and top performers. Use this to gauge where you stand compared to others and what you might need to level up faster.",
+  "how to generate certificate": "Visit the Certificate page once you have completed the required roadmap items. Follow the on‑screen prompts; some certifications may entail spending points for final export.",
+  "can i reset progress": "Yes — on the Settings page you can reset your progress. This will clear tasks and levels but keep your account; points and chat history may also be cleared.",
+  "how to change theme": "Click the moon/sun icon in the top-right corner of the navigation bar to toggle between light and dark modes. Your preference is saved so the site remembers it next time."
+}

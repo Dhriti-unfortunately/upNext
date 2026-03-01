@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Settings - upNext</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html" class="brand">upNext</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container" style="max-width:600px;">
+    <div style="text-align:center;margin-bottom:32px;">
+      <h2 style="margin-bottom:8px;">⚙️ Settings</h2>
+      <p style="color:#666;margin:0;">Manage your account and progress</p>
+    </div>
+
+    <div id="current-user-display" style="background:var(--card-bg);padding:16px;border-radius:8px;margin-bottom:24px;text-align:center;border-left:4px solid var(--accent);">
+      <!-- shows current user -->
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;">
+      <div style="background:var(--card-bg);padding:16px;border-radius:8px;">
+        <h4 style="margin:0 0 8px 0;">Reset Progress</h4>
+        <p style="margin:0 0 12px 0;font-size:0.9em;color:#666;">Clear tasks but keep your account</p>
+        <button id="reset-progress" class="btn btn-outline" style="width:100%;">Reset Progress</button>
+      </div>
+
+      <div style="background:var(--card-bg);padding:16px;border-radius:8px;">
+        <h4 style="margin:0 0 8px 0;">Switch Account</h4>
+        <p style="margin:0 0 12px 0;font-size:0.9em;color:#666;">Log in as a different user</p>
+        <button id="switch-user" class="btn btn-secondary" style="width:100%;">Switch User</button>
+      </div>
+
+      <div style="background:var(--card-bg);padding:16px;border-radius:8px;border-left:4px solid #D9555C;">
+        <h4 style="margin:0 0 8px 0;color:#D9555C;">Advanced</h4>
+        <p style="margin:0 0 12px 0;font-size:0.9em;color:#666;">Permanently delete all data</p>
+        <button id="clear-data" class="btn btn-secondary" style="width:100%;background:#D9555C;color:#fff;border:none;" onmouseover="this.style.background='#b83c45'" onmouseout="this.style.background='#D9555C';">Clear All Data</button>
+      </div>
+    </div>
+
+    <div style="margin-top:32px;text-align:center;">
+      <a href="dashboard.html" class="btn btn-outline">← Back to Dashboard</a>
+    </div>
+  </div>
+
+  <!-- RockyTalky Chatbot Widget -->
+  <div id="rockytalk-widget" class="rockytalk-widget">
+    <div class="rockytalk-header">
+      <span class="rockytalk-title">🚀 RockyTalky</span>
+      <button id="rockytalk-toggle" class="rockytalk-toggle-btn">−</button>
+    </div>
+    <div class="rockytalk-chat" id="rockytalk-chat">
+      <div class="rockytalk-messages" id="rockytalk-messages">
+        <div class="rockytalk-message bot-message">
+          <strong>RockyTalky:</strong> <p>Hi there! 🚀 I'm RockyTalky, your placement prep buddy! Ask me any questions about leveling up, perks, or tips for success!</p>
+        </div>
+      </div>
+      <div class="rockytalk-input-area">
+        <div class="rockytalk-quick-options" id="rockytalk-quick-options"></div>
+        <input type="text" id="rockytalk-input" class="rockytalk-input" placeholder="Type your question..." />
+        <button id="rockytalk-send" class="rockytalk-send-btn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

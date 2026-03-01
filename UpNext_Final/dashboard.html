@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - upNext</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html" class="brand">upNext</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container">
+    <header class="dashboard-header">
+      <h2 id="greeting">Welcome</h2>
+      <p id="branch-badge" class="branch-badge"></p>
+
+    </header>
+    <div class="progress-bar-container">
+      <div class="progress-bar">
+        <div id="overall-progress-fill" class="progress-fill" style="width:0%"></div>
+      </div>
+      <div id="overall-progress-text" class="progress-text">0% completed</div>
+    </div>
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">⭐</div>
+        <div class="stat-content">
+          <div class="stat-value" id="points">0</div>
+          <div class="stat-sub" id="level">Level 1</div>
+          <div class="stat-label">Points</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">🔥</div>
+        <div class="stat-content">
+          <div class="stat-value" id="streak">0</div>
+          <div class="stat-label">Streak</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">📊</div>
+        <div class="stat-content">
+          <div class="stat-value" id="progress">0%</div>
+          <div class="stat-label">Progress</div>
+        </div>
+      </div>
+    </section>
+    <section class="pomodoro-section">
+      <h3>⏱️ Pomodoro Timer</h3>
+      <div class="pomodoro-panel">
+        <div class="pomodoro-display">
+          <div id="pomodoro-time" class="pomodoro-time">25:00</div>
+          <p id="pomodoro-label" class="pomodoro-label">Focus Time</p>
+        </div>
+        <div class="pomodoro-controls">
+          <button id="pomodoro-start" class="btn btn-primary" style="padding:8px 16px;">Start</button>
+          <button id="pomodoro-pause" class="btn btn-secondary" style="padding:8px 16px; display:none;">Pause</button>
+          <button id="pomodoro-reset" class="btn btn-outline" style="padding:8px 16px;">Reset</button>
+        </div>
+      </div>
+    </section>
+    <section class="roadmap-section" id="roadmap-section">
+      <h3>8-Week Roadmap</h3>
+      <div id="roadmap-cards" class="roadmap-cards">
+        <!-- weekly cards will be inserted here -->
+      </div>
+    </section>
+
+    <section class="tasks-section">
+      <h3>Week 1 Tasks</h3>
+      <div id="task-list" class="task-list">
+        <!-- tasks placeholder -->
+      </div>
+    </section>
+    <div class="dashboard-footer">
+      <a href="resume.html" class="btn btn-outline">Build Resume</a>
+      <a href="leaderboard.html" class="btn btn-outline">Leaderboard</a>
+      <a href="settings.html" class="btn btn-secondary">Settings</a>
+    </div>
+  </div>
+
+  <!-- RockyTalky Chatbot Widget -->
+  <div id="rockytalk-widget" class="rockytalk-widget">
+    <div class="rockytalk-header">
+      <span class="rockytalk-title">🚀 RockyTalky</span>
+      <button id="rockytalk-toggle" class="rockytalk-toggle-btn">−</button>
+    </div>
+    <div class="rockytalk-chat" id="rockytalk-chat">
+      <div class="rockytalk-messages" id="rockytalk-messages">
+        <div class="rockytalk-message bot-message">
+          <strong>RockyTalky:</strong> <p>Hi there! 🚀 I'm RockyTalky, your placement prep buddy! Ask me any questions about leveling up, perks, or tips for success!</p>
+        </div>
+      </div>
+      <div class="rockytalk-input-area">
+        <div class="rockytalk-quick-options" id="rockytalk-quick-options"></div>
+        <input type="text" id="rockytalk-input" class="rockytalk-input" placeholder="Type your question..." />
+        <button id="rockytalk-send" class="rockytalk-send-btn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

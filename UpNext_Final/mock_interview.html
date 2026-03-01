@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mock Interview - upNext</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-mockinterview">
+  <nav class="top-nav">
+    <a href="index.html" class="brand">upNext</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="week.html">Week Tasks</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="resume.html">Resume</a>
+    <a href="perks.html">Perks</a>
+    <a href="chatroom.html">Chatroom</a>
+    <a href="settings.html">Settings</a>
+    <div class="spacer"></div>
+    <button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+
+  <div class="container">
+    <div style="text-align:center;margin-bottom:32px;">
+      <h2 id="quiz-week-title" style="margin-bottom:8px;">📝 Mock Interview</h2>
+      <p style="color:#666;font-size:0.95em;">Test your knowledge and earn bonus points for speed</p>
+    </div>
+
+    <div style="display:flex;gap:24px;max-width:900px;margin:0 auto;">
+      <div id="quiz-area" style="flex:1;min-width:300px;">
+        <!-- quiz will be rendered here by script.js -->
+      </div>
+      
+      <div id="quiz-progress" style="width:200px;background:var(--card-bg);padding:16px;border-radius:8px;border-left:4px solid #6B8EFF;height:fit-content;">
+        <p style="margin:0 0 12px 0;font-weight:600;color:#333;text-transform:uppercase;font-size:0.85em;letter-spacing:0.5px;">Progress</p>
+        <div id="questions-progress" style="margin-bottom:16px;">
+          <!-- Question indicators will be rendered here -->
+        </div>
+        <hr style="border:none;border-top:1px solid var(--border-color);margin:12px 0;"/>
+        <div style="margin-top:12px;">
+          <p style="margin:0 0 6px 0;font-size:0.85em;color:#666;">Current Score</p>
+          <div id="current-score" style="font-size:1.8em;font-weight:700;color:#6B8EFF;text-align:center;">0/4</div>
+        </div>
+        <div style="margin-top:12px;">
+          <div class="progress-bar" style="height:6px;">
+            <div id="answer-progress-fill" class="progress-fill" style="width:0%;"></div>
+          </div>
+          <p style="margin:6px 0 0 0;font-size:0.75em;color:#666;text-align:center;"><span id="percent-answered">0</span>% answered</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:24px;text-align:center;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <button id="submit-quiz" class="btn btn-primary">✓ Submit Quiz</button>
+      <a href="week.html" class="btn btn-secondary">← Back to Week</a>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
